@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abhradip Roy — Resume</title>
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0.45in 0.55in 0.45in 0.55in;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Calibri", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      color: #3a3a3a;
+      background: #ffffff;
+      font-size: 9.2pt;
+      line-height: 1.38;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    /* Header (v2 editorial serif design) */
+    header {
+      text-align: center;
+      margin-bottom: 11px;
+    }
+
+    h1 {
+      font-family: "Georgia", "Cambria", "Times New Roman", serif;
+      font-size: 25pt;
+      font-weight: 400;
+      color: #262626;
+      letter-spacing: 0.3px;
+      line-height: 1.15;
+      margin-bottom: 3px;
+    }
+
+    .subtitle {
+      font-family: "Georgia", "Cambria", "Times New Roman", serif;
+      font-style: italic;
+      font-size: 10.5pt;
+      color: #595959;
+      margin-bottom: 10px;
+    }
+
+    .contact-bar {
+      border-top: 1px solid #8a8a8a;
+      border-bottom: 1px solid #8a8a8a;
+      padding: 6px 8px;
+      font-size: 8.8pt;
+      color: #333333;
+      line-height: 1.45;
+    }
+
+    .contact-bar a {
+      color: #222222;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .sep {
+      color: #777777;
+      margin: 0 6px;
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 10px;
+    }
+
+    section:last-child {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-family: "Georgia", "Cambria", "Times New Roman", serif;
+      font-size: 9.8pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.9px;
+      color: #242424;
+      margin-bottom: 5px;
+    }
+
+    .overview p {
+      color: #3f3f3f;
+      font-size: 9.1pt;
+      line-height: 1.4;
+    }
+
+    /* Entries */
+    .entry {
+      margin-bottom: 7px;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 2px;
+    }
+
+    .entry-title {
+      font-size: 9.4pt;
+      color: #222222;
+    }
+
+    .entry-title strong {
+      font-weight: 600;
+      color: #1f1f1f;
+    }
+
+    .entry-meta {
+      font-size: 8.5pt;
+      color: #555555;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      white-space: nowrap;
+    }
+
+    .entry-sub {
+      font-size: 8.9pt;
+      color: #4a4a4a;
+      margin-bottom: 3px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .entry-sub a {
+      color: #2a2a2a;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      font-size: 8.5pt;
+    }
+
+    .project-links {
+      font-size: 8.4pt;
+      color: #555555;
+      white-space: nowrap;
+    }
+
+    .project-links a {
+      color: #2a2a2a;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    ul {
+      padding-left: 16px;
+      margin-top: 2px;
+    }
+
+    li {
+      margin-bottom: 2.5px;
+      color: #3d3d3d;
+      font-size: 9pt;
+      line-height: 1.36;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Education */
+    .edu-school {
+      font-size: 8.9pt;
+      color: #444444;
+      margin-bottom: 1.5px;
+    }
+
+    .edu-extra {
+      font-size: 8.8pt;
+      color: #4a4a4a;
+    }
+
+    /* Skills (v2 serif label + clean serif/body items) */
+    .skills-list {
+      display: flex;
+      flex-direction: column;
+      gap: 3.5px;
+    }
+
+    .skill-group {
+      font-family: "Georgia", "Cambria", "Times New Roman", serif;
+      font-size: 8.7pt;
+      line-height: 1.36;
+      color: #3a3a3a;
+    }
+
+    .skill-label {
+      font-weight: 700;
+      color: #242424;
+    }
+
+    @media print {
+      body {
+        margin: 0;
+      }
+      .page {
+        max-width: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>Abhradip Roy</h1>
+      <div class="subtitle">Full-Stack Developer | Applied AI Engineer</div>
+      <div class="contact-bar">
+        <div>
+          +91-7047191222<span class="sep">|</span>
+          <a href="mailto:abhra0312@gmail.com">abhra0312@gmail.com</a><span class="sep">|</span>
+          West Bengal, India<span class="sep">|</span>
+          <a href="https://linkedin.com/in/abhradip-roy-4ab3a1240">linkedin.com/in/abhradip-roy-4ab3a1240</a>
+        </div>
+        <div>
+          <a href="https://github.com/Abhraroy">github.com/Abhraroy</a><span class="sep">|</span>
+          <a href="https://blankxd.site">blankxd.site</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="overview">
+      <h2>Professional Overview</h2>
+      <p>
+        Full-stack developer and applied AI engineer building web products, agentic workflows, and data pipelines. I work across Next.js, FastAPI, Supabase, and Python, shipping client applications from scratch alongside tools for multimodal video analysis, website design extraction, and desktop automation.
+      </p>
+    </section>
+
+    <section>
+      <h2>Work Experience</h2>
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title"><strong>Freelance Software Developer</strong> | Self-Employed</div>
+          <div class="entry-meta">Jan 2026 – Apr 2026</div>
+        </div>
+        <div class="entry-sub">
+          <span><em>The JWEL</em> — Full-Stack E-Commerce Platform</span>
+          <span class="project-links">
+            <a href="https://github.com/Abhraroy">GitHub</a>
+          </span>
+        </div>
+        <ul>
+          <li>Built a full-stack storefront and backend for a jewellery business with Next.js, Supabase, and Razorpay, taking it from initial setup to production.</li>
+          <li>Created an admin catalog system supporting product CRUD, image uploads, asset handling, and structured inventory data.</li>
+          <li>Wired up persistent shopping carts, checkout, order processing, and Razorpay payment flows end to end.</li>
+          <li>Used Next.js server-side rendering and static generation to keep product pages fast and search-engine friendly.</li>
+          <li>Kept layouts responsive across mobile and desktop so customers can browse, place orders, and manage purchases cleanly.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title"><strong>Bachelor of Computer Applications (BCA)</strong></div>
+          <div class="entry-meta">Aug 2023 – Aug 2026</div>
+        </div>
+        <div class="entry-sub">
+          <span>Dr. B.C. Roy Academy of Professional Courses (BCRAPC), MAKAUT</span>
+          <span><strong>CGPA: 8.00 / 10</strong></span>
+        </div>
+        <div class="edu-extra">
+          <strong>Coursework:</strong> Data Structures and Algorithms, Operating Systems, DBMS, Computer Networks
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <div class="skills-list">
+        <div class="skill-group">
+          <span class="skill-label">Languages:</span> Python, JavaScript, TypeScript, SQL, C, C++
+        </div>
+        <div class="skill-group">
+          <span class="skill-label">Frameworks &amp; Libraries:</span> React.js, Next.js, Node.js, Express.js, FastAPI, Tailwind CSS, Vite, LangChain, LangGraph, Prisma
+        </div>
+        <div class="skill-group">
+          <span class="skill-label">Tools &amp; Databases:</span> Git, GitHub, MongoDB, Supabase, Supabase Realtime, Redis, NeonDB, ImageKit
+        </div>
+        <div class="skill-group">
+          <span class="skill-label">Core Areas:</span> Full-Stack Development, Object-Oriented Programming, AI Agent Development, LLM Integration, AI Automation, MCP, Agentic Workflows, Web Scraping, Web Automation, Data Extraction, Unit Testing, Software Architecture
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title"><strong>Design DNA</strong> — Website Design Intelligence</div>
+        </div>
+        <ul>
+          <li>Built an analysis pipeline that inspects rendered websites and extracts their typography, color tokens, spacing, layout grids, responsive rules, and component patterns.</li>
+          <li>Wrote an inference layer over DOM/computed styles, screenshots, and interaction behavior to derive structured design rules backed by confidence scores and clear reasoning.</li>
+          <li>Built an exporter that produces machine-readable Design Skill Files so coding agents can apply a visual language to new builds, with built-in anti-cloning and fidelity checks.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title"><strong>VidiCore Nexus</strong> — Multimodal Video Pipeline</div>
+          <div class="project-links"><a href="https://github.com/Abhraroy">GitHub</a></div>
+        </div>
+        <ul>
+          <li>Put together a modular video-processing pipeline combining OCR, face analysis, vision-language captioning, speech-to-text, and metadata extraction to turn raw video into structured records.</li>
+          <li>Combined visual, audio, text, facial, and temporal signals into a JSON classification layer for tagging topics, scenes, content types, and custom business taxonomies.</li>
+          <li>Added CPU/GPU resource handling, structured logging, error recovery, configurable stages, and a RAG layer on top so users can query processed footage directly.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title"><strong>CareerFlow AI</strong> — Desktop Job Application Copilot</div>
+          <div class="project-links"><a href="https://github.com/Abhraroy">GitHub</a></div>
+        </div>
+        <ul>
+          <li>Built an Electron and Node.js desktop app that brings job discovery, candidate profiling, resume matching, and application tracking into one workspace.</li>
+          <li>Added LLM workflows to tailor resumes for specific roles, draft cover letters, answer application questions, and rank listings against a candidate's experience.</li>
+          <li>Implemented modular job-portal integrations with embedded web views, session and auth handling, dynamic navigation, and tracking analytics.</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

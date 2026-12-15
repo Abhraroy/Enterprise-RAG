@@ -6,7 +6,7 @@ def test_env_settings():
     try:
         config = get_env_setting()
         print("All environment variables loaded successfully")
-        config.settings_clear_cache()
+        get_env_setting.cache_clear()
         print(
             "Pinecone Config:", config.PINECONE_INDEX_NAME, "-", config.PINECONE_CLOUD
         )
